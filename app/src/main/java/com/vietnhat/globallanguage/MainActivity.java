@@ -59,3 +59,4 @@ public class MainActivity extends Activity {
   catch(Exception e){new AlertDialog.Builder(this).setTitle("ROM không cho phép thao tác").setMessage("Không thể gọi API hệ thống: "+e.getClass().getSimpleName()+". Quyền ADB không bảo đảm API ẩn hoạt động. Có thể đổi ngôn ngữ trong Cài đặt nếu ROM hỗ trợ.").setPositiveButton("Mở cài đặt",(d,w)->startActivity(new Intent(android.provider.Settings.ACTION_LOCALE_SETTINGS))).setNegativeButton("Đóng",null).show();}
  }
 }
+import java.lang.Process;
